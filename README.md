@@ -14,9 +14,14 @@ The purpose of this project is to demonstrate practical software testing skills,
 - **Testing Approach:** Functional and UI Testing
 - **Environment:** Windows 11, Opera GX
 
-## Testing Scope
+## Test Account
 
-The following application features are included in the testing scope:
+- **Username:** `standard_user`
+- **Password:** `secret_sauce`
+
+These are publicly provided demo credentials for SauceDemo.
+
+## Testing Scope
 
 - Login and authentication
 - Product listing and sorting
@@ -29,16 +34,16 @@ The following application features are included in the testing scope:
 | Directory / File | Description |
 |---|---|
 | `test-plan/` | Test plan and testing scope |
-| `test-cases/` | Designed test cases |
-| `test-execution/` | Test execution results |
-| `bug-reports/` | Documented defects |
+| `test-cases/` | Designed test cases and their current status |
+| `test-execution/` | Manual test execution results |
+| `bug-reports/` | Issues observed during testing |
 | `evidence/` | Screenshots and video recordings |
 
 ## Current Testing Progress
 
-Testing is currently in progress.
+Initial testing has been performed for login, product sorting and shopping cart functionality. Checkout and logout testing are still pending.
 
-Results and identified issues will be documented throughout the project.
+The execution log records which tests have been performed and which remain untested.
 
 ## Disclaimer
 

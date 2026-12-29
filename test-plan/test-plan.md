@@ -15,6 +15,7 @@ The objective of this testing project is to evaluate the main functionalities an
 
 - **Operating System:** Windows 11 (64-bit)
 - **Browser:** Opera GX
+- **Browser Version:** Not recorded
 - **Test Account:** `standard_user`
 
 ## 4. Scope of Testing
@@ -31,13 +32,13 @@ The following functionalities are included in the testing scope:
 
 Testing is performed manually by interacting with the application through its user interface.
 
-Test cases are executed using valid and invalid input data. Actual results are compared with expected results, and any observed issues are documented as bug reports.
+Valid and invalid input data are used where applicable. Actual results are compared with expected results. Observed issues are documented in separate bug reports.
 
 ## 6. Entry Criteria
 
 - The SauceDemo website is accessible.
 - A supported browser is available.
-- Valid test credentials are available.
+- Test credentials are available.
 
 ## 7. Exit Criteria
 
