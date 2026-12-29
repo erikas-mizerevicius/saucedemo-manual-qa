@@ -7,15 +7,15 @@
 - **Browser:** Opera GX
 - **Browser Version:** Not recorded
 - **Account:** `standard_user`
-- **Execution Date:** [Add the date when recording/finalizing the test session]
+- **Execution Date:** 2026-12-29
 
 ## Execution Summary
 
 | Status | Count |
 |---|---:|
-| PASS | 9 |
+| PASS | 13 |
 | FAIL | 2 |
-| NOT RUN | 4 |
+| NOT RUN | 0 |
 | **Total** | **15** |
 
 ## Executed Test Cases
@@ -33,15 +33,10 @@
 | SD-009 | Add products to the cart | PASS | Backpack and Fleece Jacket were added successfully. |
 | SD-010 | Verify cart contents | PASS | Both products and their matching names and prices were displayed. Product images were not visible; this was recorded as an observation only. |
 | SD-011 | Remove a product from the cart | PASS | The selected product was removed successfully. |
-
-## Pending Test Cases
-
-| Test Case ID | Test | Status |
-|---|---|---|
-| SD-012 | Continue checkout with customer information | NOT RUN |
-| SD-013 | Verify checkout order summary | NOT RUN |
-| SD-014 | Complete checkout | NOT RUN |
-| SD-015 | Logout from the application | NOT RUN |
+| SD-012 | Continue checkout with customer information | PASS | The Checkout: Overview page loaded successfully. No error messages were displayed, and the order information was clearly visible. |
+| SD-013 | Verify checkout order summary | PASS | The product, price, payment and shipping information were displayed correctly. The item total was $29.99, tax was $2.40, and the final total was $32.39. |
+| SD-014 | Complete checkout | PASS | The Checkout: Complete! page displayed the order confirmation message. No errors were shown, and the Back Home button was visible. |
+| SD-015 | Return to the home page after checkout | PASS | The Products page loaded successfully. The Sauce Labs Backpack was available for purchase, the cart count was reset to 0, and no errors were displayed. |
 
 ## Notes
 
