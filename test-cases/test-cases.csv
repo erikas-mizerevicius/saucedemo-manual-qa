@@ -1,4 +1,3 @@
-```csv
 Test Case ID,Title,Priority,Preconditions,Steps,Expected Result,Actual Result,Status,Notes / Evidence
 SD-001,Login with valid credentials,High,Login page is open,"1. Enter standard_user as username. 2. Enter secret_sauce as password. 3. Click Login.",The user successfully logs in and the Products page is displayed.,Login succeeded and the Products page loaded successfully.,PASS,
 SD-002,Login with an incorrect password,High,Login page is open,"1. Enter standard_user as username. 2. Enter an incorrect password. 3. Click Login.",An authentication error message is displayed correctly inside its container.,The authentication error appeared but its text extended beyond the red border of the error container.,FAIL,See BUG-001
@@ -16,4 +15,3 @@ SD-013,Verify checkout order summary,High,The Checkout Overview page is displaye
 SD-014,Complete checkout,High,The Checkout Overview page is displayed with valid order information.,1. Click Finish. 2. Review the checkout confirmation page.,The checkout confirmation page is displayed with a successful order confirmation message.,The Checkout: Complete! page displayed the message ""Thank you for your order!"" No errors were shown and the Back Home button was visible.,PASS,
 SD-015,Return to the home page after checkout,Medium,The checkout confirmation page is displayed.,1. Click Back Home. 2. Review the Products page and shopping cart.,The user is returned to the Products page and the shopping cart is empty.,The Products page loaded successfully. Sauce Labs Backpack was available for purchase again and the cart count was reset to 0. No errors were displayed.,PASS,
 SD-016,Logout from the application,Medium,User is logged in and the Products page is displayed.,"1. Open the navigation menu. 2. Click Logout.",The user is logged out and returned to the login page.,,NOT RUN,
-```
