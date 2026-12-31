@@ -37,12 +37,7 @@
 | SD-013 | Verify checkout order summary | PASS | The product, price, payment and shipping information were displayed correctly. The item total was $29.99, tax was $2.40, and the final total was $32.39. |
 | SD-014 | Complete checkout | PASS | The Checkout: Complete! page displayed the order confirmation message. No errors were shown, and the Back Home button was visible. |
 | SD-015 | Return to the home page after checkout | PASS | The Products page loaded successfully. The Sauce Labs Backpack was available for purchase, the cart count was reset to 0, and no errors were displayed. |
-
-## Not Run
-
-| Test Case ID | Test | Status | Notes |
-|---|---|---|---|
-| SD-016 | Logout from the application | NOT RUN | Not executed yet. |
+| SD-016 | Logout from the application | PASS | After clicking Logout, the user was successfully redirected to the login page. |
 
 ## Notes
 
