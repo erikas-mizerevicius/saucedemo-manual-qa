@@ -44,4 +44,4 @@
 - Test results are based on manual execution in the browser.
 - The two login UI failures are linked to the same issue documented in `bug-reports/BUG-001-login-error-layout.md`.
 - The missing product images in the cart have not been classified as a defect because this observation alone does not establish that the behavior is incorrect.
-- SD-016 is documented but has not yet been executed.
+- All 16 planned test cases have been executed.
