@@ -13,9 +13,9 @@
 
 | Status | Count |
 |---|---:|
-| PASS | 13 |
+| PASS | 14 |
 | FAIL | 2 |
-| NOT RUN | 1 |
+| NOT RUN | 0 |
 | **Total** | **16** |
 
 ## Executed Test Cases
