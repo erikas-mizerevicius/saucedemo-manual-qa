@@ -41,11 +41,16 @@ These are publicly provided demo credentials for SauceDemo.
 
 ## Current Testing Progress
 
-Manual testing has been completed for login, product sorting, shopping cart functionality and checkout. Logout testing remains pending.
+Manual testing has been completed for all planned areas: login, product sorting, shopping cart functionality, checkout and logout.
 
-A total of 16 test cases are documented: 15 have been executed (13 PASS and 2 FAIL), and 1 is NOT RUN. The two failed test cases are associated with the same UI issue documented in `bug-reports/BUG-001-login-error-layout.md`.
+A total of 16 test cases have been executed:
+- 14 PASS
+- 2 FAIL
+- 0 NOT RUN
 
-The execution log records the results of completed tests and identifies any test cases that have not yet been executed.
+The two failed test cases are associated with the same UI issue documented in `bug-reports/BUG-001-login-error-layout.md`.
+
+All test execution results are documented in `test-execution/execution-log.md`.
 
 ## Disclaimer
 
